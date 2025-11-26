@@ -1,0 +1,180 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #fafafa;
+    color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    transition: background 0.3s, color 0.3s;
+}
+
+.logo {
+    font-size: 30px;
+    color: white;
+}
+
+h1 {
+    font-size: 28px;
+    margin: 20px 30% 20px 0;
+    color: #fff;
+}
+
+.login-container {
+    background: black;
+    padding: 20px;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #dbdbdb;
+    border-radius: 10px;
+    text-align: center;
+    border: none;
+  }
+
+button {
+    position: relative;
+    /* display: flex; */
+    /* align-items: center; */
+    margin-bottom: 15px;
+    border-radius: 15px;
+    border: 1px solid;
+    width: 60%;
+    height: 5vh;
+    padding: 0;
+    cursor: pointer;
+    margin: 15px;
+  }
+
+button:hover {
+    background-color: rgb(219, 232, 236);
+}
+button i {
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    color: #8e8e8e;
+    font-size: 16px;
+}
+
+#Dicon {
+    background-color: rgb(59, 177, 59);
+    border-radius: 50%;
+    padding: 5px;
+    color: white;
+    font-size: smaller;
+}
+
+.name, .email, .apple {
+    margin: 0;
+}
+
+.hr-container {
+    display: flex;
+    align-items: center;
+    text-align: center;
+  }
+  .hr-line1 {
+    flex-grow: 1;
+    height: 1px;
+    background-color: rgb(93, 87, 87);
+    margin: 0 10px 0 20%;
+  }
+
+  .hr-line2 {
+    flex-grow: 1;
+    height: 1px;
+    background-color: rgb(93, 87, 87);
+    margin: 0 20% 0 10px;
+  }
+  
+  .hr-text {
+    color: white;
+  }  
+
+  .input-field {
+    background-color: black;
+    border: 1px solid rgb(93, 87, 87);
+    width: 55%;
+    height: 5vh;
+    font-weight: bold;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 3px;
+    color: white;
+  }
+
+input:focus {
+    border: 2px solid rgb(63, 135, 211);
+    outline: none;
+    font-weight: lighter;
+  }
+
+  input:focus::placeholder {
+    color: rgb(63, 135, 211)
+  }
+
+  .sign-up {
+    color:  rgb(149, 133, 133);
+    margin-right: 85px;
+    margin-bottom: 70px;
+    margin-top: 40px;
+  }
+
+  a {
+    text-decoration: none;
+    color: rgb(63, 135, 211);
+
+  }
+
+  /* Dark mode styles */
+
+  body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+  }
+
+  body.dark-mode .login-container {
+    background-color: #1e1e1e;
+    border-color: #333;
+  }
+
+  body.dark-mode .input-field {
+    background: #262626;
+    color: #e0e0e0;
+    border-color: #444;
+  }
+
+  /* body.dark-mode .login-btn { 
+    background: #007ac1;
+  }  */
+
+   /* Mode Toggle Button */
+   .mode-toggle {
+    margin-bottom: 20px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+  }
+  
+  .mode-toggle button {
+    padding: 10px;
+    font-size: 16px;
+    background: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+
+  .mode-toggle button:hover {
+    background: #e0e0e0;
+  }
+  
+  .mode-toggle i {
+    color: #262626;
+  }
+  
+  .mode-toggle.dark-mode i {
+    color: #f0f0f0;
+  }
